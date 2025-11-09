@@ -1,0 +1,46 @@
+/* General Body Styles */
+body {
+    margin: 0;
+    background-color: #0d1117; /* A dark, GitHub-like background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Orbitron', sans-serif; /* A perfect font for digital clocks */
+}
+
+/* The main container for the clock */
+#digital-clock-container {
+    background-color: #010409;
+    padding: 30px 50px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0, 191, 255, 0.4); /* Deep sky blue glow */
+    border: 2px solid rgba(0, 191, 255, 0.2);
+}
+
+/* The clock text itself */
+#digital-clock {
+    font-size: 5rem; /* 80px - very large */
+    font-weight: 700;
+    color: #00bfff; /* Deep Sky Blue */
+    text-align: center;
+    letter-spacing: 5px;
+
+    /* The glowing text effect */
+    text-shadow: 
+        0 0 5px #00bfff,
+        0 0 10px #00bfff,
+        0 0 20px #00bfff,
+        0 0 40px #00bfff;
+}
+
+/* Media query for smaller screens */
+@media (max-width: 600px) {
+    #digital-clock {
+        font-size: 3rem; /* 48px */
+        letter-spacing: 3px;
+    }
+    #digital-clock-container {
+        padding: 20px 30px;
+    }
+}
